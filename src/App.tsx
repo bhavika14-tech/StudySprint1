@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type CSSProperties, type FormEvent } from
 import { Activity, Archive, ArrowRight, BarChart3, Bell, BookOpen, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, Flame, Info, Pencil, Play, Plus, RotateCcw, Search, Sparkles, Target, Trash2, Trophy, UserRound } from 'lucide-react';
 import { AppShell, Badge, Button, Card, EmptyState, Field, Modal, PageHeader } from '@/components';
 import type { AppData, Page, PlannedSession, StudyEntry, Subject } from '@/lib/types';
-import { addDays, activeSubjects, averageConfidence, currentStreak, dateDifference, formatDate, formatLongDate, getRollingSevenDays, getWeekKeys, getWeekStart, longestStreak, makeAlerts, minutesForDates, minutesForSubject, plannedMinutesForDates, sessionDuration, subjectDurationRows, latestConfidenceBySubject, weakestSubjects isOverlapping } from '@/lib/calculations';
+import { addDays, activeSubjects, averageConfidence, currentStreak, dateDifference, formatDate, formatLongDate, getRollingSevenDays, getWeekKeys, getWeekStart, longestStreak, makeAlerts, minutesForDates, minutesForSubject, plannedMinutesForDates, sessionDuration, subjectDurationRows, latestConfidenceBySubject, weakestSubjects, isOverlapping } from '@/lib/calculations';
 import { createEmptyData, demoData, loadData, makeId, saveData, todayKey } from '@/lib/storage';
 
 const namePattern = /^[\p{L}\p{N}][\p{L}\p{M}\p{N} &'+.-]*$/u;
